@@ -1,0 +1,19 @@
+---
+Name: cpulib.dll
+Author: Jose Enrique Hernandez
+Created: 2026-12-16
+Vendor: NETGATE
+ExpectedLocations:
+  - '%PROGRAMFILES%\NETGATE\Spy Emergency'
+VulnerableExecutables:
+  - Path: '%PROGRAMFILES%\NETGATE\Spy Emergency\SpyEmergencySrv.exe'
+    Type: Sideloading
+    Condition: 'Signed NETGATE Spy Emergency host. In the TerminalFix intrusion documented by Huntress, this binary was staged as bin.exe beside a patched cpulib.dll.'
+    SHA256:
+      - '2e9bc1f375a9ef303c034cb02b3c0365c8099c363c5369c1e5604afa3f74735e'
+Resources:
+  - https://www.huntress.com/blog/inside-lorem-ipsum-loader
+  - https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion
+Acknowledgements:
+  - Name: James Northey
+    Company: Huntress
